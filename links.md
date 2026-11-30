@@ -1,8 +1,9 @@
 # scvcommunications flipbooks
 
-Publications from https://issuu.com/scvcommunications (229 total).
+Publications from https://issuu.com/scvcommunications (230 total).
 Updated daily by `.github/workflows/fetch-links.yml`.
 
+- [Tipster – December 2026](https://issuu.com/scvcommunications/docs/12_december_2026_tipster_issuu_0d3eb9d57e5d3e)
 - [Tipster – November 2026](https://issuu.com/scvcommunications/docs/11_november_2026_tipster_issuu)
 - [Golf Handbook – 2026](https://issuu.com/scvcommunications/docs/golf_handbook_2026_7.1.26)
 - [Tipster – October 2026](https://issuu.com/scvcommunications/docs/10_october_2026_tipster_issuu)
